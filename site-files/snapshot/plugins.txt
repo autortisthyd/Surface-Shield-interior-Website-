@@ -1,0 +1,29 @@
+name	status	version	update
+akismet	active	5.7.2	none
+all-in-one-seo-pack	active	5.0.6.1	none
+duplicate-page	active	4.5.9	none
+fluent-smtp	active	2.4.5	none
+hostinger-easy-onboarding	active	2.1.17	unavailable
+hostinger-reach	active	1.8.5	unavailable
+hostinger	active	3.0.65	unavailable
+insert-pages	active	3.11.6	none
+litespeed-cache	active	7.9.4	none
+official-facebook-pixel	active	5.2.2	none
+widget-google-reviews	active	7.3.1	available
+google-site-kit	active	1.192.0	none
+instagram-feed	inactive	6.17.1	none
+reviews-feed	active	2.19.1	available
+ultimate-addons-for-gutenberg	active	2.20.7	none
+astra-sites	active	4.7.13	none
+super-block-slider	active	2.8.3.8	none
+sureforms	active	2.14.2	available
+surfaceshield-warranty	active	1.1.0	none
+insert-headers-and-footers	active	2.4.2	none
+wpconsent-cookies-banner-privacy-suite	active	1.2.1	none
+wpforms-lite	active	2.0.5.2	none
+wordpress-seo	inactive	28.9	none
+hostinger-preview-domain	must-use	1.4.0	
+hostinger-auto-updates	must-use	1.0.10	
+keep-uncategorized-out-of-google	must-use		
+plugin-change-log	must-use		
+surfaceshield-blog-h1	must-use		
